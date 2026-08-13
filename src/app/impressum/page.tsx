@@ -55,6 +55,15 @@ export default function ImpressumPage() {
             <hr className="border-gray-200" />
 
             <div className="space-y-4">
+              <h2 className="text-2xl font-bold text-gray-900">Hinweis zur Nutzung von Künstlicher Intelligenz (KI)</h2>
+              <p>
+                Einige auf unserer Website enthaltene Bilder, Grafiken und Texte wurden unter Einsatz generativer Künstlicher Intelligenz (KI) erstellt oder bearbeitet. Alle Inhalte wurden vor Veröffentlichung redaktionell geprüft und freigegeben.
+              </p>
+            </div>
+
+            <hr className="border-gray-200" />
+
+            <div className="space-y-4">
               <h2 className="text-2xl font-bold text-gray-900">EU-Streitschlichtung</h2>
               <p>
                 Gemäß Verordnung über Online-Streitbeilegung in Verbraucherangelegenheiten (ODR-Verordnung) möchten wir Sie über die Online-Streitbeilegungsplattform (OS-Plattform) informieren.
